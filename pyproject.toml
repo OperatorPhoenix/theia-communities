@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theia-communities"
+version = "0.1.6"
+description = "Zero-Text Early-Warning Observatory, 17 Public-Dataset Adapters & Pre-Cliff Repair Scheduler for THEIA"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.24",
+    "arche-dynamics>=0.1.6,<0.2",
+    "theia-dynamics>=0.1.6,<0.2",
+]
+
+[project.scripts]
+theia-communities = "theia_communities.cli:main"
+
+[project.entry-points."theia_dynamics.spokes"]
+communities = "theia_communities.spoke:get_spoke"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/theia-communities"
+Repository = "https://github.com/OperatorPhoenix/theia-communities"
+Issues = "https://github.com/OperatorPhoenix/theia-communities/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'THEIA Communities (theia-communities): Zero-Text Workflow Tomography and Exact Multi-Organ Repair
+  Scheduling'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/theia-communities
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/theia-communities/blob/main/LICENSE
+abstract: Standalone Python diagnostic spoke over `theia-dynamics` analyzing organizational handoff geometry,
+  escalation Braess bottlenecks, bailout atrophy, and subset-DP point-of-no-return repair schedules from
+  structural interaction logs without reading private message text.
+keywords:
+- theia-communities
+- organizational-networks
+- workflow-tomography
+- repair-scheduling
+- braess-paradox
+- zero-text-diagnostics
+references:
+- type: report
+  title: 'P06: Zero-Text Community Behavioral Veils, Multi-Organ Exact Repair Scheduling, Cellular-Sheaf
+    Incentive Diagnostics, and Constitutional Timelock Swarm Governance'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/manuscripts/P06_community_behavioral_veil_and_swarm_governance.md

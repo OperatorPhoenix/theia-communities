@@ -1,0 +1,49 @@
+{
+  "dist_info_files": {
+    "theia_communities-0.1.6.dist-info/METADATA": "0f8df7689336b9d24852f6dd52a98b660ea1147253b24b58d2c8263a54abd427",
+    "theia_communities-0.1.6.dist-info/RECORD": "7df33ac199c2058b4f7a17790b35e65d05282db4e0f5c4ee9cd42a61518a560b",
+    "theia_communities-0.1.6.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "theia_communities-0.1.6.dist-info/entry_points.txt": "4c559cfeeb50901b7853255689ad60c942a7cabff446504e5117dbff9cd9eba4",
+    "theia_communities-0.1.6.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "theia_communities-0.1.6.dist-info/top_level.txt": "3c71fb65b7f9508776af028628a0731c0febfb1184b5ae3ed350cf2772d22962"
+  },
+  "dist_name": "theia-communities",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 21,
+  "installed_files": {
+    "theia_communities/__init__.py": "a04952a31a401ad9ca13e168ec4f91586279a382b83b4e69109b8e6578e871d9",
+    "theia_communities/__main__.py": "b495f20850c16ef6a70651e41cba7a522235a26c858b0fb838935a0bffdc3551",
+    "theia_communities/_bundled_examples/healthy_mentored_project.csv": "934d4a80bfe3c18fb33cd4a16d8b8175475200368d0ad4b37da470a97342fa2a",
+    "theia_communities/_bundled_examples/onboarding_overload_stream.jsonl": "1979f7ba77ce7992a480d4e7aca66c1d689d584450f69b943332fb4f98b4104c",
+    "theia_communities/_bundled_examples/post_crisis_rule_calcification.csv": "bd65b7e316045990c02e4c7038b9e6288803bd0c26451501d044949d3c23e4d8",
+    "theia_communities/adapters/__init__.py": "2c0a5c7779d9ee976133dd7302ae30388896c1a8dd866a8d22fe84d51cb5b92c",
+    "theia_communities/adapters/_common.py": "635d8fccd688a28b4b0b134f4fd01f7d4e85f6469f4b229e27f8dc039ae66dcb",
+    "theia_communities/adapters/civic_commons.py": "6d515a3debe0bd91f26fca70602ba27dc285c9e04d5ea8b63e6d706962089fe8",
+    "theia_communities/adapters/email_org.py": "d21029ea82632f136868609374f51118b59c44b2192438870f6cc843dc64b6d2",
+    "theia_communities/adapters/fixtures.py": "874d1e90e1b6addc47182b6fa0bc5021bc4763a11b4294dcef6f38189c3c6a1c",
+    "theia_communities/adapters/github_asfi.py": "65acc476d16691068d2b000dcb5420f8bfcb1df886962484c079c00a969e8170",
+    "theia_communities/adapters/ocel_erp.py": "be2d6bc42945490c48f4dd1de45d2b2a2d1dac73c1687918473aba1069e8913a",
+    "theia_communities/adapters/servicenow_xes.py": "23273e49c7fa8469f6a61e12275ffce8799a954c1bf673ab346dd72581656394",
+    "theia_communities/cli.py": "ebf6bee1a43dbfcb4f9121e5e0f3a61a54960a24d439bd5dfb26503ffa4f8f8e",
+    "theia_communities/demos.py": "f800fe3bbe1e4b0fba54c4bddfe6dd156c5d39ae91ceb2817be02b59becaeccb",
+    "theia_communities/ingest.py": "c645939909b0df1e4636996ee18398c43f1f14cbf2ec7fd02cab300a2eae8a0c",
+    "theia_communities/migration_and_repair.py": "cf7190772f9c0911957410c181fd61fe7aca38250b12a662846731741b0a78f9",
+    "theia_communities/observatory.py": "61485bc20312c274d25194936171e1b22514337b32a9599425d0ab8d91c7962b",
+    "theia_communities/schema.py": "0f3140cb4e2e2e8e3b88d49782c844e4afbd1355438585f498e97e813ce22067",
+    "theia_communities/semantic_c14.py": "5d73ea904f4640a9b6630d8fb6bdc5b8a6acbf2c243a17dadc93bab3f7bdd4cf",
+    "theia_communities/spoke.py": "584e3afea1ffcc816e45f75297caf1f6a46a898a5b8630c03f4061cd7528301b"
+  },
+  "py_pkg": "theia_communities",
+  "repo": "theia-communities",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "1302151b9c9699130383f7b8d5e3df406359c160abb14bb6b2c919e9d94019ca",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "e2cba82f2b3438a464745a1d8fd9a9cf54e9d55de7fe7f6355e559152ad670db",
+    "pyproject.toml": "f72dbd3739908c908571f03a46e4cfbc1af1f5886d7b5a7b1e89524c1bd33881"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.6",
+  "wheel_dist_info_sha256": "c2a46f503bb56e1e8c38ac33b1f8dd3dfbca9af65e5d6caa29accc2102d4c661",
+  "wheel_installed_payload_sha256": "01faa95b160f52d33cdcfd3326bf471514e129a55505c9600f3bcfb3a8dcc37a"
+}

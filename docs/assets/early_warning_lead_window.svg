@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" width="880" height="430" role="img" aria-label="Early-Warning Lead Window vs Surface KPIs and Pre-Cliff Repair Counterfactual">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#191511"/>
+      <stop offset="100%" stop-color="#120f0c"/>
+    </linearGradient>
+    <linearGradient id="leadFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f0a846" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e85d5d" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="430" rx="14" fill="url(#bgGrad)" stroke="#463829" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" fill="#f7c873" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">Why Dashboards Miss Community Burnout — And How Zero-Text Structure Catches It Early</text>
+  <text x="32" y="59" fill="#cfc0a4" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Measured strictly from interaction timing, review queues, and graph topology — zero message text or sentiment NLP ever read.</text>
+
+  <!-- Panel 1: Surface KPIs vs Early-Warning Lead Window -->
+  <rect x="28" y="76" width="824" height="156" rx="10" fill="#1b1611" stroke="#3c3023" stroke-width="1.2"/>
+  <text x="46" y="99" fill="#f3e6cc" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="700">1. Surface KPIs Stay Green Until Collapse — Structural Timing Signals Fire 26 Steps Earlier</text>
+
+  <!-- Axes Panel 1 -->
+  <line x1="76" y1="115" x2="76" y2="206" stroke="#534433" stroke-width="1.2"/>
+  <line x1="76" y1="206" x2="824" y2="206" stroke="#534433" stroke-width="1.2"/>
+  <text x="38" y="123" fill="#9c8c72" font-family="Segoe UI, system-ui, sans-serif" font-size="10">High</text>
+  <text x="41" y="206" fill="#9c8c72" font-family="Segoe UI, system-ui, sans-serif" font-size="10">Low</text>
+
+  <!-- Lead Window Highlight -->
+  <rect x="448" y="115" width="206" height="91" fill="url(#leadFill)"/>
+  <line x1="448" y1="115" x2="448" y2="206" stroke="#ffbe6b" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="654" y1="115" x2="654" y2="206" stroke="#e85d5d" stroke-width="1.8"/>
+
+  <!-- Early Warning Label -->
+  <rect x="458" y="121" width="186" height="24" rx="5" fill="#3a2510" stroke="#c9802c" stroke-width="1"/>
+  <text x="551" y="137" text-anchor="middle" fill="#ffd494" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">Early-Warning Lead Window</text>
+
+  <!-- Surface KPI curve (flat green until cliff, then drops) -->
+  <polyline fill="none" stroke="#69c98e" stroke-width="3"
+    points="76,132 190,130 320,131 448,131 560,133 640,136 664,186 730,198 820,201"/>
+  <!-- Behavioral Strain curve (rises smoothly well before cliff) -->
+  <polyline fill="none" stroke="#f0a846" stroke-width="3"
+    points="76,196 190,194 310,185 385,172 448,154 530,137 610,124 654,119 740,118 820,118"/>
+
+  <!-- Legend Panel 1 -->
+  <line x1="94" y1="221" x2="118" y2="221" stroke="#69c98e" stroke-width="3"/>
+  <text x="124" y="225" fill="#bce8cc" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Surface KPIs (throughput, merged PRs, active headcount)</text>
+  <line x1="452" y1="221" x2="476" y2="221" stroke="#f0a846" stroke-width="3"/>
+  <text x="482" y="225" fill="#ffd9a0" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Zero-Text Behavioral Signal (recovery tails, latency, horizon)</text>
+
+  <!-- Panel 2: Pre-Cliff vs Post-Cliff Repair Counterfactual -->
+  <rect x="28" y="246" width="824" height="158" rx="10" fill="#1b1611" stroke="#3c3023" stroke-width="1.2"/>
+  <text x="46" y="269" fill="#f3e6cc" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="700">2. Same Repair, Different Timing: Acting Inside the Lead Window Saves the Community</text>
+
+  <!-- Axes Panel 2 -->
+  <line x1="76" y1="286" x2="76" y2="374" stroke="#534433" stroke-width="1.2"/>
+  <line x1="76" y1="374" x2="824" y2="374" stroke="#534433" stroke-width="1.2"/>
+  <text x="30" y="294" fill="#9c8c72" font-family="Segoe UI, system-ui, sans-serif" font-size="10">Healthy</text>
+  <text x="27" y="374" fill="#9c8c72" font-family="Segoe UI, system-ui, sans-serif" font-size="10">Collapse</text>
+
+  <!-- Pre-cliff intervention marker -->
+  <line x1="466" y1="286" x2="466" y2="374" stroke="#69c98e" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text x="472" y="299" fill="#8be5ad" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">Pre-Cliff Repair</text>
+
+  <!-- Cliff marker -->
+  <line x1="654" y1="286" x2="654" y2="374" stroke="#e85d5d" stroke-width="1.6"/>
+  <text x="660" y="366" fill="#ff9d9d" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">Tipping Point</text>
+
+  <!-- Curve A: Unrepaired (dashed crimson) -->
+  <polyline fill="none" stroke="#e85d5d" stroke-width="2.4" stroke-dasharray="6,3"
+    points="76,304 260,305 466,309 620,318 654,358 720,371 820,372"/>
+  <!-- Curve B: Post-cliff repair (amber, arrives too late) -->
+  <polyline fill="none" stroke="#f0a846" stroke-width="2.6"
+    points="76,304 260,305 466,309 620,318 654,358 710,368 745,365 820,371"/>
+  <!-- Curve C: Pre-cliff repair (solid emerald, recovers strongly) -->
+  <polyline fill="none" stroke="#69c98e" stroke-width="3.2"
+    points="76,304 260,305 466,309 520,300 600,295 700,293 820,292"/>
+
+  <!-- Legend Panel 2 -->
+  <line x1="94" y1="391" x2="118" y2="391" stroke="#69c98e" stroke-width="3.2"/>
+  <text x="124" y="395" fill="#bce8cc" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Pre-Cliff Repair (applied on warning — survives)</text>
+  <line x1="414" y1="391" x2="438" y2="391" stroke="#f0a846" stroke-width="2.6"/>
+  <text x="444" y="395" fill="#ffd9a0" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Post-Cliff Repair (same fix, too late)</text>
+  <line x1="674" y1="391" x2="698" y2="391" stroke="#e85d5d" stroke-width="2.4" stroke-dasharray="6,3"/>
+  <text x="704" y="395" fill="#ffb1b1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Unrepaired</text>
+</svg>

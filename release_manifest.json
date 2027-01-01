@@ -1,0 +1,170 @@
+{
+  "artifact_digests": {
+    "citation_cff_sha256": "1302151b9c9699130383f7b8d5e3df406359c160abb14bb6b2c919e9d94019ca",
+    "public_theorem_index.json": "ac6ccc645786fcdc6c46a2665480eed2315d8a5e8316a3a6a17cd87c4f0008d4",
+    "public_theorem_index_sha256": "afd829d7b627e9d07b2e2e13c783806796a9b38fdb42f698ea8300ce11286ab7",
+    "sdist_sha256": "15bad90750a69ec9e6f81491ced4bacddb74d9fe7b2d0e7f20b785223f3ebc6b",
+    "symbol_redirects.json": "ff36d27fa3e66917ec8c3a1ce73c763c92630629ac017543b79ce8e767ea1514",
+    "wheel_sha256": "7d378fe70b99bb354f47ce71db5c3d3d8a755687e80c94693c16e3c169c97820"
+  },
+  "b2_b4_hardening": {
+    "bool_and_nonfinite_refused": true,
+    "ingest_and_accumulators_exact": true,
+    "mvs_slack_exact_dyadic_no_cliff_snap": true,
+    "semantic_c14_v3_integrated": true
+  },
+  "b3_index_hygiene": {
+    "authored_count": 128,
+    "compiler_auxiliary_count": 0,
+    "count": 128,
+    "deduplicated_repeat_count": 0,
+    "lazy_upstream_aux_count": 0,
+    "public_theorem_index_sha256": "afd829d7b627e9d07b2e2e13c783806796a9b38fdb42f698ea8300ce11286ab7",
+    "schema_version": "open-library-public-theorem-index/v2-b3"
+  },
+  "canonical_source": {
+    "commit_sha": "5afb596f5ac9c4370be84dd14946272c01207e23",
+    "commit_timestamp_utc": "2026-12-29T13:00:18-05:00",
+    "repository": "ATLAS-CORE",
+    "source_date_epoch": 1798567218
+  },
+  "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+  "export_specification_digest": "f9f6072ff04796c2326c6f607fd1730aa26476bfaf1d78ec009027f239cf2bc6",
+  "export_toolchain_digest": "8d4732b336d88e464d30defd2f3717168ef26643205329a2644a5c56161cc55a",
+  "export_toolchain_revision": "89ffbc4f5c657c3d181d5bab1cb8ea6942b2b845",
+  "github_org": "OperatorPhoenix",
+  "github_repository_slug": "theia-communities",
+  "intended_public_release_date": "2027-01-01",
+  "known_mathematical_boundaries": [
+    {
+      "boundary_id": "TCOM-B01",
+      "severity": "scope_boundary",
+      "statement": "The observatory ingests strictly non-semantic interaction structure (timestamps, edges, queues, burden/backlog ratios) and refuses message text or ground-truth rupture labels; structural early-warning alerts prove topological/rate strain precursors, not semantic intent or individual culpability.",
+      "title": "Zero-Text Structural Signals vs. Semantic Content Attribution",
+      "witness_stable_ids": [
+        "TheiaCommunities.CommunityVeilWave1EwsLaws",
+        "TheiaCommunities.CommunityVeilWave8DeliberativeSpiralLaws"
+      ]
+    },
+    {
+      "boundary_id": "TCOM-B02",
+      "severity": "sharp_wall",
+      "statement": "Budgeted triage and sunset clauses prevent collapse strictly when executed before the point-of-no-return (PONR) cliff; once accumulated rule-calcification scars drive effective capacity below the maintenance threshold, reactive post-cliff interventions cannot restore the pre-crisis equilibrium without structural thaw.",
+      "title": "Pre-Cliff Repair Lead Window vs. Irreversible Post-Cliff Scar Ratchet",
+      "witness_stable_ids": [
+        "TheiaCommunities.CommunityVeilWave2PostCrisisLaws",
+        "TheiaCommunities.CommunityVeilWave4EpistemicThawLaws",
+        "TheiaCommunities.CommunityVeilWave6HandoffRepairLaws"
+      ]
+    },
+    {
+      "boundary_id": "TCOM-B03",
+      "severity": "regime_condition",
+      "statement": "Adding unthrottled routing capacity (Wave 9 Braess ping-pong) or optimizing proxy throughput without mentorship/3-way-match checks (Waves 10–11) can strictly worsen equilibrium latency and rework; safety guarantees hold only under the bounded-load and feedback-vertex-set invariants.",
+      "title": "Braess Paradox & Goodhart Metric Degradation Under Unconstrained Local Optimization",
+      "witness_stable_ids": [
+        "TheiaCommunities.CommunityVeilWave9BraessPingPongLaws",
+        "TheiaCommunities.CommunityVeilWave10KnowledgeCommonsLaws",
+        "TheiaCommunities.CommunityVeilWave11SupplyCreditLaws"
+      ]
+    }
+  ],
+  "lean_root_namespace": "TheiaCommunities",
+  "lean_verification": {
+    "authored_declaration_count": 128,
+    "authored_role_counts": {
+      "public_flagship": 127,
+      "validation_fixture": 1
+    },
+    "authored_theorem_count": 128,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "compiler_auxiliary_count": 0,
+    "declaration_count": 128,
+    "extended_c3_verified_pairs": 128,
+    "module_count": 10,
+    "partition_exact": true,
+    "sorry_count": 0
+  },
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "package": {
+    "field_name": "Zero-Text Early-Warning Observatory, 17 Public-Dataset Adapters, Pre-Cliff Repair Scheduling & Institutional Cost-Strain Dynamics",
+    "lean_package": "theia-communities",
+    "lean_root_namespace": "TheiaCommunities",
+    "license": "LicenseRef-MITNC-1.1",
+    "pillar_display_ascii": "THEIA Communities",
+    "pillar_display_unicode": "THEIA Communities",
+    "pillar_id": "pillar2_theia_spoke_communities",
+    "pypi_dist": "theia-communities",
+    "python_import": "theia_communities",
+    "python_import_idiom": "import theia_communities",
+    "release_date_utc": "2026-12-29T13:00:18-05:00",
+    "repo_name": "theia-communities",
+    "version": "0.1.0"
+  },
+  "pypi_distribution_name": "theia-communities",
+  "python_import_package": "theia_communities",
+  "rc_jan1_final_build_epoch": 1798617600,
+  "rc_jan1_pass3_build_epoch": 1798639200,
+  "rc_jan1_pass4_source_date_epoch": 1798761600,
+  "rc_jan1_pass5_source_date_epoch": 1798761600,
+  "release_provenance": {
+    "canonical_source_revision": "5afb596f5ac9c4370be84dd14946272c01207e23",
+    "export_specification_digest": "f9f6072ff04796c2326c6f607fd1730aa26476bfaf1d78ec009027f239cf2bc6",
+    "export_toolchain_digest": "8d4732b336d88e464d30defd2f3717168ef26643205329a2644a5c56161cc55a",
+    "export_toolchain_revision": "89ffbc4f5c657c3d181d5bab1cb8ea6942b2b845",
+    "lake_build_mode": "offline_local_cache_override"
+  },
+  "repository_url": "https://github.com/OperatorPhoenix/theia-communities",
+  "schema_version": "open-library-release-manifest/v1",
+  "toolchain_and_dependencies": {
+    "allowed_lake_build_modes": [
+      "offline_local_cache_override",
+      "clean_upstream_dependency_build"
+    ],
+    "lake_build_mode_default": "offline_local_cache_override",
+    "lake_manifest_sha256": "69fd8a5ae5a186a8cae715d2f9ecccbffdf144695d2f45c28512144aa9cbe3fa",
+    "lean_toolchain": "leanprover/lean4:v4.32.1",
+    "mathlib_rev": "v4.32.1",
+    "optional_extras": {},
+    "python_dependencies": [
+      "numpy>=1.24",
+      "arche-dynamics>=0.1.0,<0.2",
+      "theia>=0.1.0,<0.2"
+    ],
+    "python_requires": ">=3.10",
+    "upstream_lake_packages": [
+      {
+        "epoch": 1798531311,
+        "git": "https://github.com/OperatorPhoenix/arche-dynamics.git",
+        "name": "arche",
+        "rev": "cc973472080d9868fef4df77b89499f61b3c2362",
+        "source_sandbox": "work/arche_pilot_sandbox/arche-dynamics"
+      },
+      {
+        "epoch": 1798531311,
+        "git": "https://github.com/OperatorPhoenix/theia.git",
+        "name": "theia",
+        "rev": "0a77d21084a2e227a97b3a2c36c564e34cc3d6db",
+        "source_sandbox": "work/theia_pilot_sandbox/theia"
+      }
+    ]
+  },
+  "upstream_pins": {
+    "arche-dynamics": {
+      "bare_git_rev": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+      "pypi_distribution": "arche-dynamics",
+      "version": "0.1.6"
+    },
+    "theia": {
+      "bare_git_rev": "93c83fe25a1783a3706cd325d8875fc76d725d34",
+      "pypi_distribution": "theia-dynamics",
+      "version": "0.1.6"
+    }
+  },
+  "v012_build_timestamp_epoch": 1798606800,
+  "version": "0.1.6"
+}
